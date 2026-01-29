@@ -4,7 +4,17 @@ A responsive multi-page dashboard UI built with plain **HTML**, **CSS**, and **J
 
 ## Figma
 
-Design link: **(to be added)**
+Design link: [Link](https://www.figma.com/design/VP7gq0YBFt96zWQTigQUXy/Assessment-for-frontend-developer?node-id=0-1&p=f&t=fr89UR6KT0ffvI6p-0)
+
+## Live Preview
+
+Link: https://frontend-dashboard-ui.vercel.app/
+
+## Demo Preview
+
+<p align="center">
+  <img src="asset/dashboard-demo.png" width="800" />
+</p>
 
 ## Features
 
@@ -32,17 +42,16 @@ Styles:
 Scripts:
 - `script.js` (shared behavior)
 
+## Get the project
+
+### Clone
+
+```bash
+git clone https://github.com/niloyahsan1/Frontend-Developer-Skill-Assessment-Task.git
+cd Frontend-Developer-Skill-Assessment-Task
+```
+
 ## Run locally
-
-No build step required.
-
-### Option 1: Open directly
-
-Open `index.html` in your browser.
-
-### Option 2 (recommended): Local server
-
-Running via a local server avoids browser limitations with `file://`.
 
 - **VS Code**: Live Server extension, then open `index.html`
 
