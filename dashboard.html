@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Overview</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Sidebar">
+      <div class="sidebar-top">
+        <div class="brand" aria-label="Brand">
+          <div class="brand-logo" aria-hidden="true">
+            <span class="brand-bolt"></span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-item is-active" href="dashboard.html">
+          <span class="nav-icon" aria-hidden="true">🏠</span>
+          <span class="nav-label">Dashboard Overview</span>
+        </a>
+        <a class="nav-item" href="call-logs.html">
+          <span class="nav-icon" aria-hidden="true">📞</span>
+          <span class="nav-label">Call Logs</span>
+        </a>
+        <a class="nav-item" href="appointments.html">
+          <span class="nav-icon" aria-hidden="true">📅</span>
+          <span class="nav-label">Appointments</span>
+        </a>
+        <a class="nav-item" href="settings.html">
+          <span class="nav-icon" aria-hidden="true">⚙️</span>
+          <span class="nav-label">Settings</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="logout" type="button">
+          <span class="logout-icon" aria-hidden="true">⎋</span>
+          <span class="logout-text">Log Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <h1 class="page-title">Dashboard Overview</h1>
+        <div class="topbar-right">
+          <button class="icon-btn" type="button" aria-label="Notifications">
+            <span aria-hidden="true">🔔</span>
+          </button>
+          <button class="avatar" type="button" aria-label="Profile">
+            <img src="./asset/avatar.png" alt="" />
+          </button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="kpi-grid" aria-label="Key metrics">
+          <article class="card kpi">
+            <div class="kpi-row">
+              <div>
+                <div class="kpi-label">Total Calls Today</div>
+                <div class="kpi-value">127</div>
+                <div class="kpi-delta is-up">+12%</div>
+              </div>
+              <div class="kpi-icon kpi-icon-blue" aria-hidden="true">📞</div>
+            </div>
+          </article>
+
+          <article class="card kpi">
+            <div class="kpi-row">
+              <div>
+                <div class="kpi-label">AI-Handled Calls</div>
+                <div class="kpi-value">98</div>
+                <div class="kpi-delta is-up">+77%</div>
+              </div>
+              <div class="kpi-icon kpi-icon-pink" aria-hidden="true">🤖</div>
+            </div>
+          </article>
+
+          <article class="card kpi">
+            <div class="kpi-row">
+              <div>
+                <div class="kpi-label">Warm Transfer</div>
+                <div class="kpi-value">23</div>
+                <div class="kpi-delta is-up">+18%</div>
+              </div>
+              <div class="kpi-icon kpi-icon-orange" aria-hidden="true">↪</div>
+            </div>
+          </article>
+
+          <article class="card kpi">
+            <div class="kpi-row">
+              <div>
+                <div class="kpi-label">Appointments Booked</div>
+                <div class="kpi-value">34</div>
+                <div class="kpi-delta is-up">+8%</div>
+              </div>
+              <div class="kpi-icon kpi-icon-green" aria-hidden="true">📅</div>
+            </div>
+          </article>
+
+          <article class="card kpi">
+            <div class="kpi-row">
+              <div>
+                <div class="kpi-label">Missed/Failed Calls</div>
+                <div class="kpi-value">6</div>
+                <div class="kpi-delta is-down">-3%</div>
+              </div>
+              <div class="kpi-icon kpi-icon-red" aria-hidden="true">✕</div>
+            </div>
+          </article>
+
+          <article class="card kpi">
+            <div class="kpi-row">
+              <div>
+                <div class="kpi-label">Avg Call Duration</div>
+                <div class="kpi-value">3:42</div>
+                <div class="kpi-delta is-up">+15%</div>
+              </div>
+              <div class="kpi-icon kpi-icon-purple" aria-hidden="true">🕒</div>
+            </div>
+          </article>
+        </section>
+
+        <section class="card chart" aria-label="Call Trends">
+          <div class="chart-top">
+            <div>
+              <h2 class="section-title">Call Trends - This Week</h2>
+              <div class="muted">Total: 472 calls</div>
+            </div>
+            <div class="dropdown" data-dropdown>
+              <button class="dropdown-btn" type="button" data-dropdown-btn>
+                <span>This Week</span>
+                <span class="chev" aria-hidden="true">▾</span>
+              </button>
+              <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                <button type="button" role="menuitem">This Week</button>
+                <button type="button" role="menuitem">Last Week</button>
+                <button type="button" role="menuitem">This Month</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-canvas" role="img" aria-label="Area chart placeholder">
+            <div class="chart-grid"></div>
+            <div class="chart-area"></div>
+            <div class="chart-x">
+              <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+            </div>
+            <div class="chart-y">
+              <span>100</span><span>75</span><span>50</span><span>25</span><span>0</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="two-col" aria-label="Bottom panels">
+          <article class="card panel">
+            <h2 class="section-title">Recent Activity</h2>
+            <div class="list">
+              <div class="list-item">
+                <span class="dot dot-green" aria-hidden="true"></span>
+                <div>
+                  <div class="list-title">AI booked appointment for iPhone 13 screen repair</div>
+                  <div class="muted">2 min ago</div>
+                </div>
+              </div>
+              <div class="list-item">
+                <span class="dot dot-amber" aria-hidden="true"></span>
+                <div>
+                  <div class="list-title">Warm transfer to technician - Software issue</div>
+                  <div class="muted">5 min ago</div>
+                </div>
+              </div>
+              <div class="list-item">
+                <span class="dot dot-green" aria-hidden="true"></span>
+                <div>
+                  <div class="list-title">Quote provided for iPad battery replacement</div>
+                  <div class="muted">8 min ago</div>
+                </div>
+              </div>
+              <div class="list-item">
+                <span class="dot dot-red" aria-hidden="true"></span>
+                <div>
+                  <div class="list-title">Call dropped after 12 seconds</div>
+                  <div class="muted">15 min ago</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card panel">
+            <h2 class="section-title">Top Repair Requests</h2>
+            <div class="bars">
+              <div class="bar">
+                <div class="bar-top">
+                  <span>Screen Repair</span>
+                  <span class="muted">156 requests</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width: 92%"></div>
+                </div>
+              </div>
+              <div class="bar">
+                <div class="bar-top">
+                  <span>Battery Replacement</span>
+                  <span class="muted">89 requests</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width: 52%"></div>
+                </div>
+              </div>
+              <div class="bar">
+                <div class="bar-top">
+                  <span>Back Glass Repair</span>
+                  <span class="muted">67 requests</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width: 40%"></div>
+                </div>
+              </div>
+              <div class="bar">
+                <div class="bar-top">
+                  <span>Software issues</span>
+                  <span class="muted">45 requests</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width: 28%"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

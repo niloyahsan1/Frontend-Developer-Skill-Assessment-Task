@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="settings.css" />
+</head>
+
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Sidebar">
+      <div class="sidebar-top">
+        <div class="brand" aria-label="Brand">
+          <div class="brand-logo" aria-hidden="true">
+            <span class="brand-bolt"></span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-item" href="dashboard.html">
+          <span class="nav-icon" aria-hidden="true">🏠</span>
+          <span class="nav-label">Dashboard Overview</span>
+        </a>
+        <a class="nav-item" href="call-logs.html">
+          <span class="nav-icon" aria-hidden="true">📞</span>
+          <span class="nav-label">Call Logs</span>
+        </a>
+        <a class="nav-item" href="appointments.html">
+          <span class="nav-icon" aria-hidden="true">📅</span>
+          <span class="nav-label">Appointments</span>
+        </a>
+        <a class="nav-item is-active" href="settings.html">
+          <span class="nav-icon" aria-hidden="true">⚙️</span>
+          <span class="nav-label">Settings</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="logout" type="button">
+          <span class="logout-icon" aria-hidden="true">⎋</span>
+          <span class="logout-text">Log Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <h1 class="page-title">Settings</h1>
+        <div class="topbar-right">
+          <button class="icon-btn" type="button" aria-label="Notifications">
+            <span aria-hidden="true">🔔</span>
+          </button>
+          <button class="avatar" type="button" aria-label="Profile">
+            <img src="./asset/avatar.png" alt="" />
+          </button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="card settings" aria-label="Settings">
+          <div class="settings-tabs" role="tablist" aria-label="Settings tabs">
+            <button class="tab is-active" type="button" role="tab" aria-selected="true"
+              data-tab="profile">Profile</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="password">Password
+              Settings</button>
+          </div>
+
+          <div class="settings-body">
+            <div class="tab-panel is-active" role="tabpanel" data-panel="profile">
+              <div class="profile-view" data-profile-view>
+                <div class="profile-row">
+                  <div class="profile-photo">
+                    <img src="./asset/avatar.png" alt="" />
+                  </div>
+                  <button class="mini-btn" type="button" data-edit-profile>Edit Profile</button>
+                </div>
+
+                <div class="profile-fields">
+                  <div class="field">
+                    <div class="field-label">Full Name:</div>
+                    <div class="field-value">Jane D.</div>
+                  </div>
+                  <div class="field">
+                    <div class="field-label">Email:</div>
+                    <div class="field-value">jane@gmail.com</div>
+                  </div>
+                  <div class="field">
+                    <div class="field-label">Store Name:</div>
+                    <div class="field-value">Ubreakfix Store</div>
+                  </div>
+                  <div class="field">
+                    <div class="field-label">Store Address:</div>
+                    <div class="field-value">123 Main Street, New York, NY 10001</div>
+                  </div>
+                </div>
+              </div>
+
+              <form class="profile-edit" data-profile-edit>
+                <div class="profile-row">
+                  <div class="profile-photo profile-photo-editable">
+                    <img src="./asset/avatar.png" alt="" />
+                    <span class="edit-badge" aria-hidden="true">✎</span>
+                  </div>
+                </div>
+
+                <div class="form-grid">
+                  <label class="input">
+                    <span class="input-label">Full Name</span>
+                    <input type="text" value="Jane D." />
+                  </label>
+                  <label class="input">
+                    <span class="input-label">Email</span>
+                    <input type="email" value="jane@gmail.com" />
+                  </label>
+                  <label class="input">
+                    <span class="input-label">Store Name</span>
+                    <input type="text" value="Ubreakfix Store" />
+                  </label>
+                  <label class="input">
+                    <span class="input-label">Store Address</span>
+                    <input type="text" value="123 Main Street, New York" />
+                  </label>
+                </div>
+
+                <div class="form-actions">
+                  <button class="save-btn" type="button" data-save-profile>Save</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="tab-panel" role="tabpanel" data-panel="password">
+              <div class="password" aria-label="Password Settings">
+                <div class="password-hint muted">Password settings UI can be added here (not provided in images).</div>
+                <div class="form-grid form-grid-single">
+                  <label class="input">
+                    <span class="input-label">Current Password</span>
+                    <input type="password" placeholder="••••••••" />
+                  </label>
+                  <label class="input">
+                    <span class="input-label">New Password</span>
+                    <input type="password" placeholder="••••••••" />
+                  </label>
+                  <label class="input">
+                    <span class="input-label">Confirm New Password</span>
+                    <input type="password" placeholder="••••••••" />
+                  </label>
+                </div>
+                <div class="form-actions">
+                  <button class="save-btn" type="button">Update Password</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

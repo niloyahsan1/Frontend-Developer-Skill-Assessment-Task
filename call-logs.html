@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Call Logs &amp; History</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="call-logs.css" />
+</head>
+
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Sidebar">
+      <div class="sidebar-top">
+        <div class="brand" aria-label="Brand">
+          <div class="brand-logo" aria-hidden="true">
+            <span class="brand-bolt"></span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-item" href="dashboard.html">
+          <span class="nav-icon" aria-hidden="true">🏠</span>
+          <span class="nav-label">Dashboard Overview</span>
+        </a>
+        <a class="nav-item is-active" href="call-logs.html">
+          <span class="nav-icon" aria-hidden="true">📞</span>
+          <span class="nav-label">Call Logs</span>
+        </a>
+        <a class="nav-item" href="appointments.html">
+          <span class="nav-icon" aria-hidden="true">📅</span>
+          <span class="nav-label">Appointments</span>
+        </a>
+        <a class="nav-item" href="settings.html">
+          <span class="nav-icon" aria-hidden="true">⚙️</span>
+          <span class="nav-label">Settings</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="logout" type="button">
+          <span class="logout-icon" aria-hidden="true">⎋</span>
+          <span class="logout-text">Log Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <h1 class="page-title">Call Logs &amp; History</h1>
+        <div class="topbar-right">
+          <button class="icon-btn" type="button" aria-label="Notifications">
+            <span aria-hidden="true">🔔</span>
+          </button>
+          <button class="avatar" type="button" aria-label="Profile">
+            <img src="./asset/avatar.png" alt="" />
+          </button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="call-toolbar card" aria-label="Search and filters">
+          <div class="call-toolbar-row">
+            <div class="search" role="search">
+              <span class="search-icon" aria-hidden="true">🔎</span>
+              <input class="search-input" type="text" placeholder="Search by phone number, issue type..."
+                data-call-search />
+            </div>
+
+            <div class="filters">
+              <div class="dropdown" data-dropdown>
+                <button class="dropdown-btn" type="button" data-dropdown-btn>
+                  <span>All Type</span>
+                  <span class="chev" aria-hidden="true">▾</span>
+                </button>
+                <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                  <button type="button" role="menuitem" data-filter-type="all">All Type</button>
+                  <button type="button" role="menuitem" data-filter-type="ai">AI Resolved</button>
+                  <button type="button" role="menuitem" data-filter-type="warm">Warm Transfer</button>
+                  <button type="button" role="menuitem" data-filter-type="dropped">Dropped</button>
+                </div>
+              </div>
+
+              <div class="dropdown" data-dropdown>
+                <button class="dropdown-btn" type="button" data-dropdown-btn>
+                  <span>All Issues</span>
+                  <span class="chev" aria-hidden="true">▾</span>
+                </button>
+                <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                  <button type="button" role="menuitem" data-filter-issue="all">All Issues</button>
+                  <button type="button" role="menuitem" data-filter-issue="screen">Screen</button>
+                  <button type="button" role="menuitem" data-filter-issue="software">Software</button>
+                  <button type="button" role="menuitem" data-filter-issue="battery">Battery</button>
+                  <button type="button" role="menuitem" data-filter-issue="unknown">Unknown</button>
+                </div>
+              </div>
+
+              <div class="dropdown" data-dropdown>
+                <button class="dropdown-btn" type="button" data-dropdown-btn>
+                  <span>Today</span>
+                  <span class="chev" aria-hidden="true">▾</span>
+                </button>
+                <div class="dropdown-menu" role="menu" data-dropdown-menu>
+                  <button type="button" role="menuitem" data-filter-day="today">Today</button>
+                  <button type="button" role="menuitem" data-filter-day="week">This Week</button>
+                  <button type="button" role="menuitem" data-filter-day="month">This Month</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="call-layout" aria-label="Call list and details">
+          <article class="card call-list" aria-label="Call List">
+            <div class="call-list-head">
+              <h2 class="section-title">Call List</h2>
+            </div>
+
+            <div class="call-items" data-call-list>
+              <button class="call-item is-selected" type="button" data-call-item data-phone="+1 (555) 345-6789"
+                data-date="2025-12-16 09:42 AM" data-duration="5:23" data-issue="Screen" data-type="AI Resolved"
+                data-outcome="Quote provided">
+                <div class="call-item-left">
+                  <div class="call-item-icon" aria-hidden="true">📞</div>
+                  <div>
+                    <div class="call-item-phone">+1 (555) 345-6789</div>
+                    <div class="call-item-meta">2025-12-16 • 09:42 AM</div>
+                    <div class="call-item-sub">
+                      <span class="pill pill-muted">🕒 5:23</span>
+                      <span class="pill pill-muted">✓ Quote Provided</span>
+                      <span class="pill pill-blue">Screen</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="pill pill-green">AI Resolved</span>
+              </button>
+
+              <button class="call-item" type="button" data-call-item data-phone="+1 (555) 345-6789"
+                data-date="2025-12-16 09:42 AM" data-duration="5:23" data-issue="Software" data-type="Warm Transfer"
+                data-outcome="Escalated to technician">
+                <div class="call-item-left">
+                  <div class="call-item-icon" aria-hidden="true">📞</div>
+                  <div>
+                    <div class="call-item-phone">+1 (555) 345-6789</div>
+                    <div class="call-item-meta">2025-12-16 • 09:42 AM</div>
+                    <div class="call-item-sub">
+                      <span class="pill pill-muted">🕒 5:23</span>
+                      <span class="pill pill-muted">↗ Escalated to technician</span>
+                      <span class="pill pill-blue">Software</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="pill pill-amber">Warm Transfer</span>
+              </button>
+
+              <button class="call-item" type="button" data-call-item data-phone="+1 (555) 345-6789"
+                data-date="2025-12-16 09:42 AM" data-duration="5:23" data-issue="Battery" data-type="Appointment"
+                data-outcome="Appointment booked">
+                <div class="call-item-left">
+                  <div class="call-item-icon" aria-hidden="true">📞</div>
+                  <div>
+                    <div class="call-item-phone">+1 (555) 345-6789</div>
+                    <div class="call-item-meta">2025-12-16 • 09:42 AM</div>
+                    <div class="call-item-sub">
+                      <span class="pill pill-muted">🕒 5:23</span>
+                      <span class="pill pill-muted">📅 Appointment Booked</span>
+                      <span class="pill pill-blue">Battery</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="pill pill-slate">Appointment</span>
+              </button>
+
+              <button class="call-item" type="button" data-call-item data-phone="+1 (555) 345-6789"
+                data-date="2025-12-16 09:42 AM" data-duration="0:20" data-issue="Unknown" data-type="Dropped"
+                data-outcome="Call dropped">
+                <div class="call-item-left">
+                  <div class="call-item-icon" aria-hidden="true">📞</div>
+                  <div>
+                    <div class="call-item-phone">+1 (555) 345-6789</div>
+                    <div class="call-item-meta">2025-12-16 • 09:42 AM</div>
+                    <div class="call-item-sub">
+                      <span class="pill pill-muted">🕒 0:20</span>
+                      <span class="pill pill-muted">✕ Call Dropped</span>
+                      <span class="pill pill-blue">Unknown</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="pill pill-red">Dropped</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="card call-detail" aria-label="Call Details" data-call-detail>
+            <div class="call-detail-head">
+              <h2 class="section-title">Call Details</h2>
+            </div>
+
+            <div class="call-detail-grid">
+              <div class="kv">
+                <div class="kv-k">Phone Number</div>
+                <div class="kv-v" data-call-phone>+1 (555) 123-4567</div>
+              </div>
+              <div class="kv">
+                <div class="kv-k">Duration</div>
+                <div class="kv-v" data-call-duration>4:32</div>
+              </div>
+              <div class="kv">
+                <div class="kv-k">Date &amp; Time</div>
+                <div class="kv-v" data-call-date>2025-12-16 10:45 AM</div>
+              </div>
+              <div class="kv">
+                <div class="kv-k">Issue Type</div>
+                <div class="kv-v" data-call-issue>Screen</div>
+              </div>
+              <div class="kv">
+                <div class="kv-k">Call Type</div>
+                <div class="kv-v"><span class="pill pill-green" data-call-type>AI Resolved</span></div>
+              </div>
+              <div class="kv">
+                <div class="kv-k">Outcome</div>
+                <div class="kv-v" data-call-outcome>Quote provided</div>
+              </div>
+            </div>
+
+            <button class="btn btn-purple" type="button">
+              <span aria-hidden="true">▶</span>
+              <span>Play Audio Recording</span>
+            </button>
+
+            <div class="call-transcript">
+              <div class="call-transcript-head">
+                <span class="doc" aria-hidden="true">📄</span>
+                <span class="section-title">Conversation Transcript</span>
+              </div>
+              <div class="transcript" role="region" aria-label="Transcript">
+                <div class="msg msg-ai">
+                  <div class="msg-who">AI Assistant:</div>
+                  <div>Thank you for calling UBreakFix! How can I help you today?</div>
+                </div>
+                <div class="msg msg-user">
+                  <div class="msg-who">Customer:</div>
+                  <div>Hi, my iPhone 13 screen is cracked. How much would it cost to repair?</div>
+                </div>
+                <div class="msg msg-ai">
+                  <div class="msg-who">AI Assistant:</div>
+                  <div>I can help you with that! For an iPhone 13 screen repair, our price is $199. This includes parts,
+                    labor, and comes with a 90-day warranty. Would you like to book an appointment?</div>
+                </div>
+                <div class="msg msg-user">
+                  <div class="msg-who">Customer:</div>
+                  <div>Yes, please! When are you available?</div>
+                </div>
+                <div class="msg msg-ai">
+                  <div class="msg-who">AI Assistant:</div>
+                  <div>Great! I have availability today at 2:00 PM or tomorrow at 10:00 AM. Which works better for you?
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

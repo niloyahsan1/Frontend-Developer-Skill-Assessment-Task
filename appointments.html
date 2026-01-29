@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appointments</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="appointments.css" />
+</head>
+
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Sidebar">
+      <div class="sidebar-top">
+        <div class="brand" aria-label="Brand">
+          <div class="brand-logo" aria-hidden="true">
+            <span class="brand-bolt"></span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-item" href="dashboard.html">
+          <span class="nav-icon" aria-hidden="true">🏠</span>
+          <span class="nav-label">Dashboard Overview</span>
+        </a>
+        <a class="nav-item" href="call-logs.html">
+          <span class="nav-icon" aria-hidden="true">📞</span>
+          <span class="nav-label">Call Logs</span>
+        </a>
+        <a class="nav-item is-active" href="appointments.html">
+          <span class="nav-icon" aria-hidden="true">📅</span>
+          <span class="nav-label">Appointments</span>
+        </a>
+        <a class="nav-item" href="settings.html">
+          <span class="nav-icon" aria-hidden="true">⚙️</span>
+          <span class="nav-label">Settings</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="logout" type="button">
+          <span class="logout-icon" aria-hidden="true">⎋</span>
+          <span class="logout-text">Log Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <h1 class="page-title">Appointments</h1>
+        <div class="topbar-right">
+          <button class="icon-btn" type="button" aria-label="Notifications">
+            <span aria-hidden="true">🔔</span>
+          </button>
+          <button class="avatar" type="button" aria-label="Profile">
+            <img src="./asset/avatar.png" alt="" />
+          </button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="kpi-grid" aria-label="Appointment metrics">
+          <article class="card kpi">
+            <div class="kpi-row">
+              <div>
+                <div class="kpi-label">Total Booked</div>
+                <div class="kpi-value">34</div>
+                <div class="kpi-delta is-up">+8 this week</div>
+              </div>
+              <div class="kpi-icon kpi-icon-blue" aria-hidden="true">📅</div>
+            </div>
+          </article>
+
+          <article class="card kpi">
+            <div class="kpi-row">
+              <div>
+                <div class="kpi-label">AI Booked</div>
+                <div class="kpi-value">28</div>
+                <div class="kpi-delta">82% of total</div>
+              </div>
+              <div class="kpi-icon kpi-icon-green" aria-hidden="true">✓</div>
+            </div>
+          </article>
+
+          <article class="card kpi">
+            <div class="kpi-row">
+              <div>
+                <div class="kpi-label">Pending</div>
+                <div class="kpi-value">3</div>
+                <div class="kpi-delta">Awaiting confirmation</div>
+              </div>
+              <div class="kpi-icon kpi-icon-orange" aria-hidden="true">⏳</div>
+            </div>
+          </article>
+        </section>
+
+        <section class="card booking" aria-label="Booking Link">
+          <div class="booking-row">
+            <div>
+              <div class="booking-label">Booking Link</div>
+              <div class="booking-input">
+                <input type="text" value="https://techstore.com/book?id=store123" readonly data-booking-link />
+              </div>
+            </div>
+            <button class="copy-btn" type="button" data-copy-btn>
+              <span class="copy-btn-icon" aria-hidden="true">⧉</span>
+              <span>Copy Link</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="card table-card" aria-label="Appointments Table">
+          <div class="table-card-head">
+            <div class="table">
+              <div class="table-row table-row-head">
+                <div>Client Name</div>
+                <div>Client Phone</div>
+                <div>Client mail</div>
+                <div>Device</div>
+                <div>Repair Type</div>
+                <div>Date</div>
+                <div>Slot no</div>
+                <div>Start Time</div>
+              </div>
+
+              <div class="table-row">
+                <div class="link">Jane.D</div>
+                <div>01960685765</div>
+                <div>admin@gmail.com</div>
+                <div>Apple/iPhone 13pro</div>
+                <div>Screen</div>
+                <div>02/06/2026</div>
+                <div>1</div>
+                <div>09:00</div>
+              </div>
+              <div class="table-row">
+                <div class="link">Jane.D</div>
+                <div>01960685765</div>
+                <div>admin@gmail.com</div>
+                <div>Apple/iPhone 13pro</div>
+                <div>Screen</div>
+                <div>02/06/2026</div>
+                <div>1</div>
+                <div>10:00</div>
+              </div>
+              <div class="table-row">
+                <div class="link">Jane.D</div>
+                <div>01960685765</div>
+                <div>admin@gmail.com</div>
+                <div>Apple/iPhone 13pro</div>
+                <div>Screen</div>
+                <div>02/06/2026</div>
+                <div>1</div>
+                <div>11:00</div>
+              </div>
+              <div class="table-row">
+                <div class="link">Jane.D</div>
+                <div>01960685765</div>
+                <div>admin@gmail.com</div>
+                <div>Apple/iPhone 13pro</div>
+                <div>Screen</div>
+                <div>02/06/2026</div>
+                <div>1</div>
+                <div>12:00</div>
+              </div>
+              <div class="table-row">
+                <div class="link">Jane.D</div>
+                <div>01960685765</div>
+                <div>admin@gmail.com</div>
+                <div>Apple/iPhone 13pro</div>
+                <div>Screen</div>
+                <div>02/06/2026</div>
+                <div>1</div>
+                <div>02:00</div>
+              </div>
+              <div class="table-row">
+                <div class="link">Jane.D</div>
+                <div>01960685765</div>
+                <div>admin@gmail.com</div>
+                <div>Apple/iPhone 13pro</div>
+                <div>Screen</div>
+                <div>02/06/2026</div>
+                <div>1</div>
+                <div>03:00</div>
+              </div>
+            </div>
+
+            <div class="pager" aria-label="Pagination" data-pager>
+              <button class="pager-btn" type="button" data-page="prev">&lt; Previous</button>
+              <button class="pager-num" type="button" data-page="1">1</button>
+              <button class="pager-num is-active" type="button" data-page="2">2</button>
+              <button class="pager-num" type="button" data-page="3">3</button>
+              <button class="pager-num" type="button" data-page="4">4</button>
+              <button class="pager-num" type="button" data-page="5">5</button>
+              <span class="pager-dots">...</span>
+              <button class="pager-num" type="button" data-page="11">11</button>
+              <button class="pager-btn" type="button" data-page="next">Next &gt;</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
